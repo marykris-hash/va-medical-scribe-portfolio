@@ -1,0 +1,354 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mary Kris Camacho — VA Medical Scribe</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0b6cf0;
+      --accent-2:#0654c7;
+      --radius:12px;
+      --maxw:900px;
+      color-scheme: light;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg, #f6f8fb 0%, #f2f6fb 100%);
+      display:flex;
+      align-items:flex-start;
+      justify-content:center;
+      padding:32px 16px;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+    }
+
+    .container{
+      width:100%;
+      max-width:var(--maxw);
+      background:transparent;
+    }
+
+    header.hero{
+      background:linear-gradient(90deg, rgba(11,108,240,0.08), rgba(6,84,199,0.04));
+      border-radius:var(--radius);
+      padding:28px;
+      margin-bottom:18px;
+      display:flex;
+      gap:20px;
+      align-items:center;
+      box-shadow:0 6px 18px rgba(16,24,40,0.06);
+    }
+    .hero .photo{
+      width:96px;
+      height:96px;
+      border-radius:14px;
+      background:linear-gradient(135deg,#e9f0ff,#ffffff);
+      flex:0 0 96px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      color:var(--accent);
+      font-size:28px;
+      border:1px solid rgba(11,108,240,0.08);
+    }
+    .hero .intro{
+      flex:1;
+      min-width:0;
+    }
+    .hero h1{
+      margin:0 0 6px 0;
+      font-size:20px;
+      letter-spacing:-0.2px;
+    }
+    .hero p.lead{
+      margin:0;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .contact{
+      margin-top:12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      font-size:13px;
+      color:var(--muted);
+    }
+    .contact a{ color:var(--accent); text-decoration:none; font-weight:600 }
+
+    main{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:18px;
+      align-items:start;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:12px;
+      padding:18px;
+      box-shadow:0 6px 20px rgba(16,24,40,0.04);
+    }
+
+    .section-title{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+      margin-bottom:12px;
+    }
+    .section-title h2{ margin:0; font-size:16px }
+    .section-title small{ color:var(--muted) }
+
+    .summary p{ margin:0 0 8px 0; color:#374151 }
+
+    .skills{ display:flex; flex-wrap:wrap; gap:8px; margin-top:6px }
+    .skill{
+      background:#f1f5f9;
+      color:#0f172a;
+      padding:8px 10px;
+      border-radius:999px;
+      font-size:13px;
+      border:1px solid rgba(15,23,42,0.04);
+    }
+
+    .timeline{ display:flex; flex-direction:column; gap:12px }
+    .entry{ display:flex; gap:12px; align-items:flex-start }
+    .entry .meta{ min-width:110px; font-size:13px; color:var(--muted) }
+    .entry .body h3{ margin:0 0 6px 0; font-size:15px }
+    .entry .body p{ margin:0; color:#374151; font-size:14px }
+
+    aside .card + .card{ margin-top:14px }
+
+    .cta{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:600;
+      font-size:14px;
+      border:0;
+      cursor:pointer;
+    }
+    .btn-primary{
+      background:linear-gradient(180deg,var(--accent),var(--accent-2));
+      color:white;
+      box-shadow:0 8px 18px rgba(11,108,240,0.18);
+    }
+    .btn-ghost{
+      background:transparent;
+      border:1px solid rgba(15,23,42,0.06);
+      color:#111827;
+    }
+
+    footer{
+      margin-top:18px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* Responsive */
+    @media (max-width:920px){
+      main{ grid-template-columns:1fr; }
+      .hero{ flex-direction:row; gap:16px; align-items:center }
+      .photo{ width:84px; height:84px; border-radius:12px; font-size:24px }
+    }
+    @media (max-width:480px){
+      .hero{ padding:18px }
+      .contact{ font-size:12px }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+
+    <header class="hero" aria-label="Intro">
+      <div class="photo" aria-hidden="true">MK</div>
+      <div class="intro">
+        <h1>Mary Kris Camacho — VA Medical Scribe</h1>
+        <p class="lead">Medical Technology graduate • Clinical documentation • EHR (Bizbox) • Remote-friendly</p>
+
+        <div class="contact" aria-hidden="false">
+          <div>📍 Brgy. Barandal, Calamba City</div>
+          <div>📱 <a href="tel:+639621168242">0962-116-8242</a></div>
+          <div>✉️ <a href="mailto:camachomarykris0@gmail.com">camachomarykris0@gmail.com</a></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Main column -->
+      <div class="card">
+        <div class="section-title">
+          <h2>Professional Summary</h2>
+          <small>Concise overview</small>
+        </div>
+        <section class="summary" aria-labelledby="summary">
+          <p>
+            I’m a highly motivated Medical Technology graduate with hands-on experience in clinical documentation,
+            laboratory diagnostics, and patient data management. Trained in medical terminology and EHR use (Bizbox),
+            I deliver accurate transcription and maintain strict confidentiality. Currently preparing for Medical
+            Technologist licensure and available for remote medical scribing and VA support.
+          </p>
+        </section>
+
+        <div style="height:12px"></div>
+
+        <div class="section-title">
+          <h2>Core Competencies</h2>
+          <small>Skills & tools</small>
+        </div>
+        <div class="skills" aria-hidden="false">
+          <span class="skill">Medical Documentation</span>
+          <span class="skill">Transcription</span>
+          <span class="skill">EHR — Bizbox</span>
+          <span class="skill">Medical Terminology</span>
+          <span class="skill">Data Entry</span>
+          <span class="skill">Appointment Scheduling</span>
+          <span class="skill">HIPAA Awareness</span>
+          <span class="skill">Lab Workflow</span>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="section-title">
+          <h2>Experience</h2>
+          <small>Clinical rotations & volunteering</small>
+        </div>
+
+        <div class="timeline" aria-label="Experience timeline">
+          <article class="entry" aria-labelledby="intern">
+            <div class="meta">Sept 2024 — Aug 2025</div>
+            <div class="body">
+              <h3 id="intern">Medical Technology Intern — Laguna Holy Family Hospital</h3>
+              <p>
+                Rotated through Outpatient, Hematology, Clinical Chemistry, Blood Bank, Microbiology, Histopathology,
+                Microscopy, and Immunoserology. Documented lab test results, transcribed reports, and managed patient
+                data with Bizbox EHR while maintaining confidentiality.
+              </p>
+            </div>
+          </article>
+
+          <article class="entry" aria-labelledby="volunteer">
+            <div class="meta">2024</div>
+            <div class="body">
+              <h3 id="volunteer">Volunteer — Philippine Red Cross</h3>
+              <p>
+                Assisted during mass blood donation events, helping register donors and maintain accurate participant
+                records. Received Certificate of Appreciation for service.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div style="height:16px"></div>
+
+        <div class="section-title">
+          <h2>Certifications & Trainings</h2>
+          <small>Selected</small>
+        </div>
+        <ul style="margin:0 0 0 18px; color:#374151;">
+          <li>Phlebotomy Training — Laguna Holy Family Hospital (Nov 2024)</li>
+          <li>Certificate of Appreciation — Mass Blood Donation (Apr 2024)</li>
+        </ul>
+
+        <div style="height:16px"></div>
+
+        <div class="section-title">
+          <h2>Notable Strengths</h2>
+          <small>Why I’m a good fit</small>
+        </div>
+        <ul style="margin:0 0 0 18px; color:#374151;">
+          <li>Fast, accurate typing with attention to clinical detail</li>
+          <li>Confidential handling of sensitive patient data</li>
+          <li>Quick to adapt to new EHRs and remote workflows</li>
+        </ul>
+
+      </div>
+
+      <!-- Sidebar -->
+      <aside>
+        <div class="card" aria-labelledby="contact">
+          <div class="section-title">
+            <h2 id="contact">Hire / Contact</h2>
+            <small>Let's connect</small>
+          </div>
+
+          <p style="margin:0 0 8px 0; color:#374151;">
+            I’m available for part-time or full-time remote scribing and VA roles. I can do real-time transcription,
+            charting, patient follow up messages, and EHR data entry.
+          </p>
+
+          <div class="cta" role="group" aria-label="contact actions">
+            <!-- Replace # with actual download or hosted links if you have them -->
+            <a class="btn btn-primary" href="mailto:camachomarykris0@gmail.com?subject=VA%20Medical%20Scribe%20Opportunity" aria-label="Email Mary Kris">
+              ✉️ Email Me
+            </a>
+            <a class="btn btn-ghost" href="#" aria-label="Download portfolio PDF">
+              ⬇️ Download PDF
+            </a>
+          </div>
+
+          <hr style="margin:14px 0; border:none; border-top:1px solid #eef2ff" />
+
+          <div style="font-size:13px; color:var(--muted)">
+            <strong>Availability</strong>
+            <div>Immediate (remote shifts possible)</div>
+            <div style="height:8px"></div>
+            <strong>Preferred tools</strong>
+            <div>Bizbox, MS Office, Zoom, Google Meet</div>
+          </div>
+        </div>
+
+        <div class="card" aria-labelledby="quick">
+          <div class="section-title">
+            <h2 id="quick">Quick Links</h2>
+            <small>Useful</small>
+          </div>
+
+          <ul style="margin:0; padding-left:18px; color:#374151;">
+            <li><a href="#" style="color:var(--accent); text-decoration:none;">Full Resume (PDF)</a></li>
+            <li><a href="#" style="color:var(--accent); text-decoration:none;">Clinical Trainings & Certificates</a></li>
+            <li><a href="#" style="color:var(--accent); text-decoration:none;">References / Contact</a></li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <span id="year"></span> Mary Kris Camacho — VA Medical Scribe · Designed for job applications & personal portfolio
+    </footer>
+
+  </div>
+
+  <script>
+    // Small interactive niceties
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // If you have actual file paths for downloads, replace href="#" anchors with those links.
+  </script>
+</body>
+</html>
